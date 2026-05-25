@@ -1,0 +1,15 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Node (por si acaso)
+node_modules/
+
+# Excel original (opcional - quítalo si lo quieres en el repo)
+# Calendario_Airbnb_Con_Flujo.xlsx

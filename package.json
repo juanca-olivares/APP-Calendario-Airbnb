@@ -1,0 +1,10 @@
+{
+  "name": "calendario-airbnb-depto",
+  "version": "1.0.0",
+  "description": "PWA para gestión del arriendo Airbnb del depto (Juanca, Gaby, Vicky)",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "npx serve ."
+  },
+  "license": "MIT"
+}
